@@ -9,7 +9,7 @@ use rtrs::logger;
 extern crate alloc;
 use alloc::boxed::Box;
 
-logger!("RADIO");
+logger!("radio");
 
 #[derive(Debug)]
 pub enum RadioError {
